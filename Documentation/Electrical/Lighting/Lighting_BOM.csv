@@ -1,0 +1,12 @@
+Ref,Component,Total Cost USD,Quantity,Manufacturer,Part No.,Distributor,Distributor Part No.,URL
+"L1, L2",Cool-white 1 m COB LED strip 12 V,23.90,2,Adafruit (iPixel strip),4612,Adafruit,4612,https://www.adafruit.com/product/4612
+"U1, U2",MOSFET driver board,7.90,2,Adafruit,5648,Adafruit,5648,https://www.adafruit.com/product/5648
+F1,3 A blade fuse,0.44,1,Littelfuse,0287003.PXCN,DigiKey,F4193-ND,https://www.digikey.com/en/products/detail/littelfuse-inc/0287003-PXCN/3102553
+"F2, F3",2 A blade fuse,0.92,2,Littelfuse,0287002.PXCN,DigiKey,F4192-ND,https://www.digikey.com/en/products/detail/littelfuse-inc/0287002-PXCN/3102552
+F1-F3,Fuse holders (shop allowance 3 x 6.00),18.00,3,Littelfuse,0FHA0001ZXJ,DigiKey,F3347-ND,https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/0FHA0001ZXJ/2004051
+B1,Custom metal bracket cheeks per drawing M1 (shop allowance 8 x 3.00),24.00,8,Shop-made,per M1,Shop,N/A,N/A
+W1,"Stranded wire: 18 AWG feed, 20 AWG LED pairs, 24 AWG logic (shop allowance)",12.00,1 lot,Shop stock,N/A,Shop,N/A,N/A
+"J1, J2",Terminal blocks and insulated terminations (shop allowance),9.00,1 lot,Shop stock,N/A,Shop,N/A,N/A
+B1,"M3/M4 fasteners, washers, locking nuts (shop allowance)",10.00,1 lot,Shop stock,N/A,Shop,N/A,N/A
+N/A,"Electronics cover, strip backing bars, insulated standoffs, cable relief, labels (shop allowance)",8.00,1 lot,Shop stock,N/A,Shop,N/A,N/A
+TOTAL,Bench prototype planning total (pre-tax),114.16,,,,,,
